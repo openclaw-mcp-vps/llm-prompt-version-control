@@ -1,0 +1,39 @@
+{
+  "name": "llm-prompt-version-control",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.53.0",
+    "@google/generative-ai": "^0.24.1",
+    "@lemonsqueezy/lemonsqueezy.js": "^2.0.0",
+    "@planetscale/database": "^1.19.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "diff": "^8.0.2",
+    "drizzle-orm": "^0.44.5",
+    "lucide-react": "^0.542.0",
+    "next": "15.5.15",
+    "next-auth": "^5.0.0-beta.29",
+    "openai": "^5.17.0",
+    "react": "^19.0.0",
+    "react-diff-viewer": "npm:react-diff-viewer-continued@^4.2.0",
+    "react-dom": "^19.0.0",
+    "stripe": "^18.0.0",
+    "tailwind-merge": "^3.3.1",
+    "tailwindcss": "^4.1.12",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.12",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "typescript": "^5.9.2"
+  }
+}
